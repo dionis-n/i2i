@@ -1,0 +1,6 @@
+data/
+artifacts/
+.venv/
+__pycache__/
+.pytest_cache/
+model.cbm

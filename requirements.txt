@@ -1,0 +1,6 @@
+catboost==1.2.10
+numba==0.68.1
+numpy==2.4.6
+polars==2.2.0
+pyarrow==26.0.1
+pytest==9.2.0
